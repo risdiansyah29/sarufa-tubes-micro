@@ -64,6 +64,22 @@ Proyek Tugas Besar Mikrokontroler berupa gim ketangkasan refleks (**Reflex Maste
 
 ---
 
+## Diagram Blok, Flowchart, & Skematik Rangkaian
+
+### 1. Diagram Blok Sistem
+
+![Diagram Blok Sistem Reflex Master](docs/images/diagram-blok.png)
+
+### 2. Flowchart Program & State Machine
+
+![Flowchart Program Reflex Master](docs/images/flowchart.jpg)
+
+### 3. Skematik Rangkaian (KiCad)
+
+![Schematic Reflex Master Challenge](docs/images/schematic.jpg)
+
+---
+
 ## Arsitektur Firmware
 
 - **System Clock (`RCC_Init`)**: HSI **16 MHz** (`SYSCLK = AHB = APB1 = APB2 = 16 MHz`).
@@ -106,6 +122,11 @@ Tekan SW1-SW4 untuk mulai...
 ```text
 ├── .vscode/
 │   └── extensions.json   # Rekomendasi ekstensi PlatformIO IDE
+├── docs/
+│   └── images/
+│       ├── diagram-blok.png
+│       ├── flowchart.jpg
+│       └── schematic.jpg
 ├── include/
 ├── lib/
 ├── src/
@@ -156,3 +177,7 @@ pio run -t upload
 # Buka Serial Monitor (9600 bps)
 pio device monitor
 ```
+
+### Alternatif: Web Serial Monitor Console
+
+Anda juga dapat memantau output serial, grafik waktu reaksi, dan replika hardware *real-time* langsung dari browser (Chrome / Edge berbasis Web Serial API) melalui **[Reflex Master Console](https://reflex-master-console.vercel.app)** (`9600 bps`, `8N1`, `DTR=0`, `RTS=0`).
